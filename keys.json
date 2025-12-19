@@ -1,0 +1,22 @@
+{
+  "keys": [
+    {
+      "key": "FREE-TEST-1234",
+      "hwid": "",
+      "status": "ACTIVE",
+      "uses": 0,
+      "maxUses": 1000,
+      "expires": 1893456000,
+      "note": "Free test key"
+    },
+    {
+      "key": "COMMUNITY-KEY-2024",
+      "hwid": "",
+      "status": "ACTIVE",
+      "uses": 0,
+      "maxUses": 9999,
+      "expires": 1924992000,
+      "note": "Community access key"
+    }
+  ]
+}
